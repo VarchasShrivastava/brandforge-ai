@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+openai
+requests
+python-jose
+passlib[bcrypt]
+certifi
